@@ -1,0 +1,33 @@
+
+class Animal:
+    def __init__(self, name, color, gender, energy, hunger):
+        self.name = name
+        self.color = color
+        self.gender = gender
+        self.energy = energy
+        self.hunger = hunger
+
+
+    def describe(self):
+        print(f"Name: {self.name}")
+        print(f"Color: {self.color}")
+        print(f"Gender: {self.gender}")
+        print(f"Energy: {self.energy}")
+        print(f"Hunger: {self.hunger}")
+
+   
+    def sleep(self):
+        print(f"{self.name} is sleeping. Energy is now {self.energy}.")
+
+
+animal1 = Animal("Dog", "Black", "Male", 70, 90)
+animal2 = Animal("Cat", "White", "Female", 20, 80)
+animal3 = Animal("Rabbit", "Brown", "Male", 50, 60)
+
+animal1.describe()
+animal1.sleep()
+
+animal2.describe()
+animal3.describe()
+
+
